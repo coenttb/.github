@@ -1,42 +1,11 @@
-# Security Policy
+# Security policy
 
-## Supported Versions
+## Reporting a vulnerability
 
-Security updates are provided for the latest version of each project. Older versions may not receive security updates.
+Do not open a public issue or discussion for a suspected vulnerability.
 
-## Reporting a Vulnerability
+Open the affected repository on GitHub, select **Security**, then **Advisories**, then **Report a vulnerability**. This creates a private report owned by the repository whose code is affected.
 
-**Please do not report security vulnerabilities through public GitHub issues.**
+Include the affected version or commit, impact, reproduction conditions, and any proposed mitigation. Avoid including credentials, personal data, private repository content, or unrelated machine-local paths.
 
-To report a security vulnerability:
-
-1. **Email:** Send details to security@coenttb.com (if available) or open a private security advisory
-2. **Include:**
-   - Description of the vulnerability
-   - Steps to reproduce
-   - Potential impact
-   - Suggested fix (if available)
-
-## Response Timeline
-
-- **Initial Response:** Within 48 hours
-- **Status Update:** Within 7 days
-- **Fix Timeline:** Depends on severity (critical issues prioritized)
-
-## Disclosure Policy
-
-- We follow coordinated disclosure
-- Security issues will be fixed before public disclosure
-- Credit will be given to reporters (unless anonymity is requested)
-
-## Security Best Practices
-
-When using coenttb packages:
-- Keep dependencies up to date
-- Enable Dependabot for automatic security updates
-- Review security advisories for dependencies
-- Follow package-specific security guidelines in READMEs
-
-## Questions
-
-For security questions or concerns, contact us at https://coenttb.com.
+If the repository does not show **Report a vulnerability**, do not substitute another repository. Contact the account owner via coenttb.com and identify only the affected repository until private reporting is restored.
