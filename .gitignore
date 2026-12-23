@@ -1,0 +1,50 @@
+# ========== CANONICAL (auto-synced, do not edit) ==========
+# This file is generated - do not edit by hand.
+
+*~
+.DS_Store
+
+Package.resolved
+Thumbs.db
+
+# Top-level entries (opt-in only)
+# A `.github` repository holds what GitHub reads for its account: the
+# profile page, the community files and `.github/`.
+/*
+!/.github/
+!/profile/
+!/CODE_OF_CONDUCT.md
+!/CONTRIBUTING.md
+!/PULL_REQUEST_TEMPLATE.md
+!/SECURITY.md
+!/SUPPORT.md
+!/LICENSE
+!/LICENSE.md
+!/LICENSE-COMMERCIAL.md
+!/README.md
+!/.gitignore
+
+# Prose: the community files, the templates and the profile page.
+*.md
+!README.md
+!LICENSE.md
+!LICENSE-COMMERCIAL.md
+!/CODE_OF_CONDUCT.md
+!/CONTRIBUTING.md
+!/PULL_REQUEST_TEMPLATE.md
+!/SECURITY.md
+!/SUPPORT.md
+!/.github/**/*.md
+!/profile/README.md
+
+# Tool state: dot-directories are denied at EVERY depth, not just the
+# root. /.github is re-included after.
+**/.*/
+!/.github/
+
+# Closed semantic capability admissions
+!**/.benchmarks/
+!**/.snapshots/
+!**/Fixtures/MANIFEST.md
+
+# ========== END CANONICAL ==========
